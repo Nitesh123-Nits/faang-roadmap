@@ -82,7 +82,7 @@
       if (!confirm("Replace progress on this device with the backup?")) return;
       KEYS.forEach(k => { if (typeof j.data[k] === "string") localStorage.setItem(k, j.data[k]); });
       location.reload();
-    } catch (e) { toast("That file is not a valid FAANG Run backup."); }
+    } catch (e) { toast("That file is not a valid DevAscent backup."); }
   };
   host.appendChild(file);
   btn("Import backup", () => file.click());

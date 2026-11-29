@@ -1,6 +1,10 @@
-# FAANG Run
+# DevAscent
 
-A personal tracker for FAANG-style interview preparation: a customisable roadmap, progress tracking and light/dark mode. Static site with no build step; it works offline once installed.
+An interview prep roadmap for software engineers aiming at top product companies, whether that's Big Tech, a fast-growing startup or any strong engineering team. It covers DSA, low-level design, system design, a daily log and mock interviews, with a customisable 26-week plan, progress tracking and light/dark mode.
+
+ 
+
+Static site with no build step; it works offline once installed.
 
 ## Run locally
 

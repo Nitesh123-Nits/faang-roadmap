@@ -1,4 +1,4 @@
-/* FAANG Run ↔ Engage glue: streak/XP for ticking tasks, solving problems, studying guides and the daily log.
+/* DevAscent ↔ Engage glue: streak/XP for ticking tasks, solving problems, studying guides and the daily log.
  * Runs after the main inline script, so its globals (W, done, tKey, focusWeek, openWeek, lc, …) are in scope. */
 (function () {
   "use strict";
@@ -21,7 +21,7 @@
   document.head.appendChild(st);
 
   Engage.init({
-    key: "faang-run-2027-engage", app: "FAANG Run", url: "./?source=reminder", icon: "icons/icon-192.png",
+    key: "faang-run-2027-engage", app: "DevAscent", url: "./?source=reminder", icon: "icons/icon-192.png",
     nextUp,
     mountChip(btn) {
       const hero = document.querySelector("header.hero"); if (!hero) return;

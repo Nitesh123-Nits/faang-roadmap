@@ -1,13 +1,13 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>FAANG Run</title>
-<meta name="description" content="26-week FAANG interview prep tracker: DSA, LLD, HLD, daily log, mocks. Works offline.">
+<title>DevAscent</title>
+<meta name="description" content="DevAscent: a 26-week interview prep roadmap for software engineers aiming at top product companies. DSA, LLD, HLD, daily log and mocks. Works offline.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="study.css">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a1a18" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="FAANG Run">
+<meta name="apple-mobile-web-app-title" content="DevAscent">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -442,7 +442,7 @@ body.is-offline .pwa-off{display:block}
     <div class="hero-top">
       <div>
         <div class="eyebrow">26-week interview prep · Backend Engineer → SDE-2 / L4–L5</div>
-        <h1>FAANG Run</h1>
+        <h1>DevAscent</h1>
         <p class="sub"><span id="planSpan">26 weeks · pick your start date</span> · ~20 h a week around a full-time job. DSA every day, design on weekends, loops in March and April.</p>
         <div class="badges" id="badges"></div>
       </div>
@@ -485,7 +485,7 @@ body.is-offline .pwa-off{display:block}
       <div class="side-col">
         <div class="tiles">
           <div class="card tile"><span>Problems solved</span><b class="num" id="tProb">0</b><span id="tProbSub">goal ~380 by week 26</span><div class="bar"><i id="tProbBar" style="--pc:var(--p1)"></i></div></div>
-          <div class="card tile"><span>Days to FAANG applications</span><b class="num" id="tApply">0</b><span id="tApplyDate">Week 22</span></div>
+          <div class="card tile"><span>Days to top-tier applications</span><b class="num" id="tApply">0</b><span id="tApplyDate">Week 22</span></div>
           <div class="card tile"><span>Current phase</span><b id="tPhase" style="font-size:1.25rem;padding-top:6px">—</b><span id="tPhaseSub"></span><div class="bar"><i id="tPhaseBar"></i></div></div>
           <div class="card tile"><span>Contest rating goal</span><b class="num">1700+</b><span>Sun 08:00 IST weekly</span></div>
         </div>
@@ -592,7 +592,7 @@ body.is-offline .pwa-off{display:block}
         <tr><td><span class="cname" style="--c:var(--p4)">Netflix</span></td><td><span class="lvl">Senior only</span></td><td>Very limited in India</td><td>Culture-memo heavy, senior-level loops.</td><td><span class="fit lo">Later in career</span><br>Not this cycle.</td></tr>
       </tbody>
     </table></div>
-    <p class="note">The same prep clears FAANG-tier pay in India at Uber, Atlassian, Databricks, LinkedIn, Salesforce, Stripe, Walmart Global Tech, Flipkart, Rubrik and Goldman Sachs. Use 3–4 of them as warm-up loops in weeks 21–23. Check each careers page for current openings.</p>
+    <p class="note">The same prep clears top-tier pay in India at Uber, Atlassian, Databricks, LinkedIn, Salesforce, Stripe, Walmart Global Tech, Flipkart, Rubrik and Goldman Sachs. Use 3–4 of them as warm-up loops in weeks 21–23. Check each careers page for current openings.</p>
 
     <div class="phead" id="edge"><h3>Your edge and your gaps</h3><p>Read from your resume: what interviewers will dig into, and the claims to defend line by line.</p></div>
     <div class="edge">
@@ -738,7 +738,7 @@ const W = [
   probs:[P("First Missing Positive","first-missing-positive","H","AMZ MSFT"),P("Longest Increasing Path in a Matrix","longest-increasing-path-in-a-matrix","H","GOO AMZ"),P("Basic Calculator","basic-calculator","H","GOO AMZ"),P("Word Ladder II","word-ladder-ii","H","AMZ"),P("Sliding Puzzle","sliding-puzzle","H","AMZ"),P("Max Points on a Line","max-points-on-a-line","H","GOO AMZ"),P("Count of Smaller Numbers After Self","count-of-smaller-numbers-after-self","H","GOO")],
   reads:[["News feed (Hello Interview)",HI("fb-news-feed")],["WhatsApp chat (Hello Interview)",HI("whatsapp")],["Job scheduler (Hello Interview)",HI("job-scheduler")],["Design a chat system (ByteByteGo)",BB("design-a-chat-system")]]},
  {f:"HLD 3 · Checkpoint 3",dsa:"Re-solve your weakest 15",th:"HLD 6: Video streaming, Ride-hailing (geo), Payment system, Search typeahead",ms:true,
-  tasks:["Design: Payment / ledger system (idempotency keys, double-entry)","Design: Uber-style matching (geohash, quadtree)","Design: YouTube / Netflix (CDN, encoding pipeline)","CHECKPOINT: 1 HLD mock with an engineer from a FAANG","Count solved — target ~260"],
+  tasks:["Design: Payment / ledger system (idempotency keys, double-entry)","Design: Uber-style matching (geohash, quadtree)","Design: YouTube / Netflix (CDN, encoding pipeline)","CHECKPOINT: 1 HLD mock with an engineer from a top product company","Count solved — target ~260"],
   probs:[P("Trapping Rain Water (re-solve)","trapping-rain-water","H","AMZ GOO META BBG"),P("Merge k Sorted Lists (re-solve)","merge-k-sorted-lists","H","AMZ META GOO MSFT"),P("Serialize and Deserialize Binary Tree (re-solve)","serialize-and-deserialize-binary-tree","H","AMZ GOO META MSFT UBER"),P("Word Break (re-solve)","word-break","M","AMZ GOO META"),P("Course Schedule II (re-solve)","course-schedule-ii","M","AMZ META GOO")],
   reads:[["Payment system (Hello Interview)",HI("payment-system")],["Uber (Hello Interview)",HI("uber")],["YouTube (Hello Interview)",HI("youtube")],["Designing robust APIs with idempotency (Stripe)","https://stripe.com/blog/idempotency"],["Search autocomplete (ByteByteGo)",BB("design-a-search-autocomplete-system")]]},
  {f:"Amazon Mode",dsa:"Amazon-frequent problems",th:"Behavioral: 16 Leadership Principles, STAR format",
@@ -753,7 +753,7 @@ const W = [
   tasks:["Apply to 4–5 warm-up companies (Uber, Atlassian, Salesforce…)","Practise coding in a plain Google Doc, no autocomplete","Solve 10 hard problems","Send 10 more referral requests","Prepare 'questions to ask the interviewer' list"],
   probs:[P("Text Justification","text-justification","H","GOO AMZ"),P("Frog Jump","frog-jump","H","GOO AMZ"),P("The Skyline Problem","the-skyline-problem","H","GOO AMZ MSFT"),P("Trapping Rain Water II","trapping-rain-water-ii","H","GOO"),P("Minimum Number of Refueling Stops","minimum-number-of-refueling-stops","H","GOO"),P("Shortest Subarray with Sum at Least K","shortest-subarray-with-sum-at-least-k","H","GOO")],
   reads:[["Google: How we hire","https://www.google.com/about/careers/applications/how-we-hire/"],["Questions to ask your interviewer (Tech Interview Handbook)",TIH("final-questions/")]]},
- {f:"FAANG Applications",dsa:"Meta / Microsoft-frequent, speed drills",th:"Microsoft & Amazon loop review, OA practice",
+ {f:"Top-tier Applications",dsa:"Meta / Microsoft-frequent, speed drills",th:"Microsoft & Amazon loop review, OA practice",
   tasks:["Apply to Amazon, Google, Microsoft (via referrals)","Do 2 timed online assessments (HackerRank style, 90 min)","Speed drill: 2 mediums in 40 min, 3 times","Count solved — target ~320"],
   probs:[P("Valid Palindrome II","valid-palindrome-ii","E","META"),P("Range Sum of BST","range-sum-of-bst","E","META"),P("Custom Sort String","custom-sort-string","M","META"),P("Max Consecutive Ones III","max-consecutive-ones-iii","M","META GOO"),P("Simplify Path","simplify-path","M","META MSFT"),P("Next Permutation","next-permutation","M","META GOO"),P("Interval List Intersections","interval-list-intersections","M","META"),P("String to Integer (atoi)","string-to-integer-atoi","M","MSFT AMZ"),P("Reverse Nodes in k-Group","reverse-nodes-in-k-group","H","MSFT AMZ META")],
   reads:[["LeetCode mock assessments","https://leetcode.com/assessment/"]]},
@@ -1287,7 +1287,7 @@ const RES = [
     ["Tech Interview Handbook: Behavioral","https://www.techinterviewhandbook.org/behavioral-interview/","STAR structure and common questions."],
     ["Levels.fyi","https://www.levels.fyi","Comp bands by level and city for negotiation."]]},
   {c:"Mocks",l:[
-    ["interviewing.io","https://interviewing.io","Anonymous mocks with FAANG engineers (paid)."],
+    ["interviewing.io","https://interviewing.io","Anonymous mocks with engineers from top companies (paid)."],
     ["Pramp","https://www.pramp.com","Free peer mocks, good for volume."],
     ["LeetCode mock assessments","https://leetcode.com/assessment/","Timed OA-style practice."]]},
   {c:"Engineering blogs (read on commute)",l:[
@@ -1408,7 +1408,7 @@ function renderWeeks(){const fw=focusWeek(),cw=currentWeek();
 }
 
 /* ---------- calendar ---------- */
-const EVENTS=[[6,"Checkpoint 1","~90 problems · 2 mediums in 45 min"],[12,"Checkpoint 2","LLD mock · ~180 problems · rating 1550+"],[18,"Checkpoint 3","HLD mock with a FAANG engineer · ~260 problems"],[20,"Referrals start","Resume rewrite done · 10 requests out"],[21,"Warm-up applications","Uber, Atlassian, Salesforce and similar"],[22,"FAANG applications","Amazon, Google, Microsoft via referrals"],[23,"Mock sprint","12+ mocks across weeks 23–24"],[25,"Interview loops","Notes within an hour of each round"],[26,"Offers","Compare on levels.fyi, negotiate in writing"]];
+const EVENTS=[[6,"Checkpoint 1","~90 problems · 2 mediums in 45 min"],[12,"Checkpoint 2","LLD mock · ~180 problems · rating 1550+"],[18,"Checkpoint 3","HLD mock with a senior engineer · ~260 problems"],[20,"Referrals start","Resume rewrite done · 10 requests out"],[21,"Warm-up applications","Uber, Atlassian, Salesforce and similar"],[22,"Top-tier applications","Amazon, Google, Microsoft via referrals"],[23,"Mock sprint","12+ mocks across weeks 23–24"],[25,"Interview loops","Notes within an hour of each round"],[26,"Offers","Compare on levels.fyi, negotiate in writing"]];
 function renderCal(){
   const end=new Date(START);end.setDate(end.getDate()+26*7-1);const td=today();
   const evDays=new Set(EVENTS.map(([w])=>+wkDates(w-1)[0]));
@@ -1747,7 +1747,7 @@ if(START_SET&&currentWeek()===0)setSave(`Week 1 starts ${fmtL(START)}`);
 <script src="study.js" defer></script>
 <script src="code.js" defer></script>
 <script src="engage.js" defer></script>
-<script src="engage-faang.js" defer></script>
+<script src="engage-app.js" defer></script>
 <script src="pwa.js" defer></script>
 
 </body></html>

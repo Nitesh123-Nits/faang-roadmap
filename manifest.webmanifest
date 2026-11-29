@@ -1,7 +1,7 @@
 {
-  "name": "FAANG Run",
-  "short_name": "FAANG Run",
-  "description": "26-week FAANG interview prep tracker: DSA, LLD, HLD, daily log and mocks. Works offline.",
+  "name": "DevAscent",
+  "short_name": "DevAscent",
+  "description": "26-week interview prep roadmap for software engineers aiming at top product companies: DSA, LLD, HLD, daily log and mocks. Works offline.",
   "id": "./",
   "start_url": "./?source=pwa",
   "scope": "./",
