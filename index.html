@@ -267,6 +267,19 @@ td .cname{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var
 .fit{display:inline-block;font:600 .64rem var(--mono);padding:2px 7px;border-radius:999px;margin-bottom:4px}
 .fit.hi{background:var(--p5-soft);color:var(--p5)}.fit.md{background:var(--p3-soft);color:var(--p3)}.fit.lo{background:var(--surface-2);color:var(--muted)}
 .note{font-size:.82rem;color:var(--muted);margin:0}
+.lcx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px;align-items:start}
+@media (max-width:760px){.lcx{grid-template-columns:minmax(0,1fr)}}
+.lcx-wide{grid-column:1/-1}
+.lcx .box h3{flex-wrap:wrap}
+.lcq{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.lctag{font:500 .68rem var(--mono);padding:2px 7px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted)}
+.lcc{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:10px 0;border-top:1px solid var(--line)}
+.lcc:first-child{border-top:0;padding-top:0}
+.lcc b{font-weight:600}.lcc .cd{font:600 .82rem var(--mono);color:var(--accent);text-align:right}
+.lcc .note a{white-space:nowrap}
+.lcchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.lcqn{font:600 .64rem var(--mono);color:var(--muted);min-width:22px}
+.lcmeta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
 .edge{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 @media (max-width:780px){.edge{grid-template-columns:1fr}}
 .ecard{padding:18px}
@@ -489,6 +502,7 @@ body.is-offline .pwa-off{display:block}
           <div class="card tile"><span>Current phase</span><b id="tPhase" style="font-size:1.25rem;padding-top:6px">—</b><span id="tPhaseSub"></span><div class="bar"><i id="tPhaseBar"></i></div></div>
           <div class="card tile"><span>Contest rating goal</span><b class="num">1700+</b><span>Sun 08:00 IST weekly</span></div>
         </div>
+        <div class="card box" id="lcDash" hidden><h3>LeetCode today <small><a href="#" id="lcDashGo">Open tab</a></small></h3><div id="lcDashBody"></div></div>
         <div class="card box"><h3>Company readiness <small>problems solved per tag</small></h3><div class="cobars" id="cobars"></div></div>
         <div class="card box"><h3>Next checkpoint</h3><div class="next" id="nextCk"></div></div>
         <div class="card box"><h3>Daily routine</h3>
@@ -620,8 +634,14 @@ body.is-offline .pwa-off{display:block}
 
   <!-- LEETCODE -->
   <section class="panel" id="tab-leetcode" role="tabpanel" hidden>
-    <div class="phead"><div class="eyebrow">Live from your profile</div><h2>LeetCode</h2><p>Your solved count from your public LeetCode profile. Enter your username once; it is remembered on this device.</p></div>
-    <div class="card box" id="lcCard" style="max-width:560px"><h3>Solved problems <small id="lcWho"></small></h3><div id="lcBody"></div></div>
+    <div class="phead"><div class="eyebrow">Daily · contests · your profile</div><h2>LeetCode</h2><p>Today's daily problem, the next Weekly and Biweekly contests, the questions from recent contests and your solved count. Tick a problem to mark it solved; it counts toward your streak and the Problems tab.</p></div>
+    <div class="lcx">
+      <div class="card box" id="lcDaily"><h3>Daily problem <small id="lcDailyWhen"></small></h3><div id="lcDailyBody"><p class="note">Loading…</p></div></div>
+      <div class="card box" id="lcNext"><h3>Upcoming contests <small>your local time</small></h3><div id="lcNextBody"></div></div>
+      <div class="card box lcx-wide" id="lcContest"><h3>Contest questions <small id="lcContestWhen"></small></h3><div id="lcContestBody"><p class="note">Loading…</p></div></div>
+      <div class="card box" id="lcRecent"><h3>Recent daily problems <small>catch up on missed days</small></h3><div id="lcRecentBody"><p class="note">Loading…</p></div></div>
+      <div class="card box" id="lcCard"><h3>Solved problems <small id="lcWho"></small></h3><div id="lcBody"></div></div>
+    </div>
   </section>
 
   <!-- CODE -->
@@ -1746,6 +1766,7 @@ if(START_SET&&currentWeek()===0)setSave(`Week 1 starts ${fmtL(START)}`);
 </script>
 <script src="study.js" defer></script>
 <script src="code.js" defer></script>
+<script src="leetcode-live.js" defer></script>
 <script src="engage.js" defer></script>
 <script src="engage-app.js" defer></script>
 <script src="pwa.js" defer></script>
