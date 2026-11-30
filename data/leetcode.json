@@ -1,6 +1,451 @@
 {
- "updated": null,
- "daily": null,
- "dailies": [],
- "contests": {}
+ "updated": "2026-11-30T08:03:29.763Z",
+ "daily": {
+  "date": "2026-11-30",
+  "id": "1357",
+  "title": "Apply Discount Every n Orders",
+  "slug": "apply-discount-every-n-orders",
+  "difficulty": "Medium",
+  "acRate": 74.2,
+  "paid": false,
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Design"
+  ]
+ },
+ "dailies": [
+  {
+   "date": "2026-11-30",
+   "id": "1357",
+   "title": "Apply Discount Every n Orders",
+   "slug": "apply-discount-every-n-orders",
+   "difficulty": "Medium",
+   "acRate": 74.2,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Design"
+   ]
+  }
+ ],
+ "contests": {
+  "weekly": [
+   {
+    "slug": "weekly-contest-530",
+    "no": 530,
+    "title": "Weekly Contest 530",
+    "start": "2026-11-29T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4125",
+      "title": "Find the Mirror Exception",
+      "slug": "find-the-mirror-exception",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4126",
+      "title": "Count Valid K-Distance Strings",
+      "slug": "count-valid-k-distance-strings",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4127",
+      "title": "Maximum Billboard Revenue",
+      "slug": "maximum-billboard-revenue",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4128",
+      "title": "Weighted Range Sum Queries",
+      "slug": "weighted-range-sum-queries",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
+   {
+    "slug": "weekly-contest-529",
+    "no": 529,
+    "title": "Weekly Contest 529",
+    "start": "2026-11-22T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4120",
+      "title": "Count Dominant Elements",
+      "slug": "count-dominant-elements",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4121",
+      "title": "Minimum Cost to Make All Array Elements Equal",
+      "slug": "minimum-cost-to-make-all-array-elements-equal",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4122",
+      "title": "Earliest Signal Activation Times",
+      "slug": "earliest-signal-activation-times",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4123",
+      "title": "Minimum Cost to Delete Array",
+      "slug": "minimum-cost-to-delete-array",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
+   {
+    "slug": "weekly-contest-528",
+    "no": 528,
+    "title": "Weekly Contest 528",
+    "start": "2026-11-15T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4111",
+      "title": "Count Consistent Subarrays I",
+      "slug": "count-consistent-subarrays-i",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4112",
+      "title": "Maximize Score After Zeroing Subtrees",
+      "slug": "maximize-score-after-zeroing-subtrees",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4113",
+      "title": "Game of Divisible Sums",
+      "slug": "game-of-divisible-sums",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4114",
+      "title": "Count Consistent Subarrays II",
+      "slug": "count-consistent-subarrays-ii",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
+   {
+    "slug": "weekly-contest-527",
+    "no": 527,
+    "title": "Weekly Contest 527",
+    "start": "2026-11-08T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4106",
+      "title": "Find Mismatched Segments Between Two Strings",
+      "slug": "find-mismatched-segments-between-two-strings",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": [
+       "String"
+      ]
+     },
+     {
+      "id": "4107",
+      "title": "Count Valid Suffix Sorts I",
+      "slug": "count-valid-suffix-sorts-i",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": [
+       "Array",
+       "Hash Table",
+       "Counting"
+      ]
+     },
+     {
+      "id": "4108",
+      "title": "Minimum Cost to Make Red Nodes Connected",
+      "slug": "minimum-cost-to-make-red-nodes-connected",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": [
+       "String",
+       "Dynamic Programming",
+       "Tree",
+       "Depth-First Search"
+      ]
+     },
+     {
+      "id": "4109",
+      "title": "Count Valid Suffix Sorts II",
+      "slug": "count-valid-suffix-sorts-ii",
+      "credit": 7,
+      "difficulty": "Hard",
+      "tags": [
+       "Array",
+       "Hash Table",
+       "Sliding Window",
+       "Rolling Hash",
+       "String Matching",
+       "Counting",
+       "Hash Function"
+      ]
+     }
+    ]
+   },
+   {
+    "slug": "weekly-contest-526",
+    "no": 526,
+    "title": "Weekly Contest 526",
+    "start": "2026-11-01T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4097",
+      "title": "Minimum Value of Merged Integers",
+      "slug": "minimum-value-of-merged-integers",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4098",
+      "title": "Minimize the Maximum Value of GCD-Connected Array",
+      "slug": "minimize-the-maximum-value-of-gcd-connected-array",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": [
+       "Math",
+       "Greedy",
+       "Number Theory"
+      ]
+     },
+     {
+      "id": "4099",
+      "title": "Minimum Operations to Sort With Locked Indices",
+      "slug": "minimum-operations-to-sort-with-locked-indices",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": [
+       "Array",
+       "Divide and Conquer",
+       "Greedy",
+       "Binary Indexed Tree",
+       "Segment Tree",
+       "Sorting",
+       "Merge Sort"
+      ]
+     },
+     {
+      "id": "4100",
+      "title": "Minimum Cost Path With Even XOR Parity",
+      "slug": "minimum-cost-path-with-even-xor-parity",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": [
+       "Array",
+       "Dynamic Programming",
+       "Bit Manipulation",
+       "Tree",
+       "Depth-First Search"
+      ]
+     }
+    ]
+   },
+   {
+    "slug": "weekly-contest-525",
+    "no": 525,
+    "title": "Weekly Contest 525",
+    "start": "2026-10-25T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4092",
+      "title": "Binary Digit Score",
+      "slug": "binary-digit-score",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4093",
+      "title": "Maximize Sum After At Most K Digit Rearrangements",
+      "slug": "maximize-sum-after-at-most-k-digit-rearrangements",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4094",
+      "title": "Count Frequency Staircase Subarrays I",
+      "slug": "count-frequency-staircase-subarrays-i",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4095",
+      "title": "Count Frequency Staircase Subarrays II",
+      "slug": "count-frequency-staircase-subarrays-ii",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   }
+  ],
+  "biweekly": [
+   {
+    "slug": "biweekly-contest-196",
+    "no": 196,
+    "title": "Biweekly Contest 196",
+    "start": "2026-11-21T14:30:00.000Z",
+    "questions": [
+     {
+      "id": "4116",
+      "title": "Assign Umbrella on Rainy Days",
+      "slug": "assign-umbrella-on-rainy-days",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4117",
+      "title": "Minimum Range After Sum Operations",
+      "slug": "minimum-range-after-sum-operations",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4118",
+      "title": "Minimum Operations to Make Mountain Array I",
+      "slug": "minimum-operations-to-make-mountain-array-i",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4119",
+      "title": "Minimum Set Bits in a Valid Integer",
+      "slug": "minimum-set-bits-in-a-valid-integer",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
+   {
+    "slug": "biweekly-contest-195",
+    "no": 195,
+    "title": "Biweekly Contest 195",
+    "start": "2026-11-07T14:30:00.000Z",
+    "questions": [
+     {
+      "id": "4102",
+      "title": "Count Valid Substrings I",
+      "slug": "count-valid-substrings-i",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": [
+       "String",
+       "Enumeration"
+      ]
+     },
+     {
+      "id": "4103",
+      "title": "Remove Elements by Type and Color",
+      "slug": "remove-elements-by-type-and-color",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": [
+       "Array",
+       "Stack"
+      ]
+     },
+     {
+      "id": "4104",
+      "title": "Count Valid Substrings II",
+      "slug": "count-valid-substrings-ii",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": [
+       "Hash Table",
+       "String",
+       "Enumeration"
+      ]
+     },
+     {
+      "id": "4105",
+      "title": "Repeated String Match II",
+      "slug": "repeated-string-match-ii",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": [
+       "Math",
+       "String",
+       "String Matching",
+       "Number Theory"
+      ]
+     }
+    ]
+   },
+   {
+    "slug": "biweekly-contest-194",
+    "no": 194,
+    "title": "Biweekly Contest 194",
+    "start": "2026-10-24T14:30:00.000Z",
+    "questions": [
+     {
+      "id": "4088",
+      "title": "Difference Between Peaks and Valleys",
+      "slug": "difference-between-peaks-and-valleys",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4089",
+      "title": "Count Subarrays With Loose Bounds",
+      "slug": "count-subarrays-with-loose-bounds",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4090",
+      "title": "Count Magical Substring Pairs I",
+      "slug": "count-magical-substring-pairs-i",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4091",
+      "title": "Count Magical Substring Pairs II",
+      "slug": "count-magical-substring-pairs-ii",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   }
+  ]
+ }
 }
