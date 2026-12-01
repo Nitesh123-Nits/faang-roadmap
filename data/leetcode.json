@@ -1,20 +1,44 @@
 {
- "updated": "2026-11-30T08:03:29.763Z",
+ "updated": "2026-12-01T15:51:07.886Z",
  "daily": {
-  "date": "2026-11-30",
-  "id": "1357",
-  "title": "Apply Discount Every n Orders",
-  "slug": "apply-discount-every-n-orders",
+  "date": "2026-12-01",
+  "id": "1201",
+  "title": "Ugly Number III",
+  "slug": "ugly-number-iii",
   "difficulty": "Medium",
-  "acRate": 74.2,
+  "acRate": 41.5,
   "paid": false,
   "tags": [
-   "Array",
-   "Hash Table",
-   "Design"
+   "Math",
+   "Binary Search",
+   "Combinatorics",
+   "Number Theory",
+   "Least Common Multiple",
+   "Euclidean Algorithm",
+   "Greatest Common Divisor",
+   "Inclusion-Exclusion Principle"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-01",
+   "id": "1201",
+   "title": "Ugly Number III",
+   "slug": "ugly-number-iii",
+   "difficulty": "Medium",
+   "acRate": 41.5,
+   "paid": false,
+   "tags": [
+    "Math",
+    "Binary Search",
+    "Combinatorics",
+    "Number Theory",
+    "Least Common Multiple",
+    "Euclidean Algorithm",
+    "Greatest Common Divisor",
+    "Inclusion-Exclusion Principle"
+   ]
+  },
   {
    "date": "2026-11-30",
    "id": "1357",
