@@ -1,0 +1,14 @@
+{
+  "appId": "io.github.nitesh123nits.devascent",
+  "appName": "DevAscent",
+  "webDir": "www",
+  "backgroundColor": "#f7f6f3",
+  "server": {
+    "url": "https://nitesh123-nits.github.io/faang-roadmap/?source=app",
+    "errorPath": "offline.html",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
