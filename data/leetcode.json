@@ -1,25 +1,42 @@
 {
- "updated": "2026-12-01T15:51:07.886Z",
+ "updated": "2026-12-02T02:55:01.943Z",
  "daily": {
-  "date": "2026-12-01",
-  "id": "1201",
-  "title": "Ugly Number III",
-  "slug": "ugly-number-iii",
+  "date": "2026-12-02",
+  "id": "1202",
+  "title": "Smallest String With Swaps",
+  "slug": "smallest-string-with-swaps",
   "difficulty": "Medium",
-  "acRate": 41.5,
+  "acRate": 62,
   "paid": false,
   "tags": [
-   "Math",
-   "Binary Search",
-   "Combinatorics",
-   "Number Theory",
-   "Least Common Multiple",
-   "Euclidean Algorithm",
-   "Greatest Common Divisor",
-   "Inclusion-Exclusion Principle"
+   "Array",
+   "Hash Table",
+   "String",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Sorting"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-02",
+   "id": "1202",
+   "title": "Smallest String With Swaps",
+   "slug": "smallest-string-with-swaps",
+   "difficulty": "Medium",
+   "acRate": 62,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Sorting"
+   ]
+  },
   {
    "date": "2026-12-01",
    "id": "1201",
