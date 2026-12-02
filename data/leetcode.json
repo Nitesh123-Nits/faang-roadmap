@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T02:55:01.943Z",
+ "updated": "2026-12-02T21:22:23.117Z",
  "daily": {
   "date": "2026-12-02",
   "id": "1202",
   "title": "Smallest String With Swaps",
   "slug": "smallest-string-with-swaps",
   "difficulty": "Medium",
-  "acRate": 62,
+  "acRate": 66.7,
   "paid": false,
   "tags": [
    "Array",
@@ -25,7 +25,7 @@
    "title": "Smallest String With Swaps",
    "slug": "smallest-string-with-swaps",
    "difficulty": "Medium",
-   "acRate": 62,
+   "acRate": 66.7,
    "paid": false,
    "tags": [
     "Array",
