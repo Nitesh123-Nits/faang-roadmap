@@ -1,24 +1,38 @@
 {
- "updated": "2026-12-02T21:22:23.117Z",
+ "updated": "2026-12-03T07:42:28.388Z",
  "daily": {
-  "date": "2026-12-02",
-  "id": "1202",
-  "title": "Smallest String With Swaps",
-  "slug": "smallest-string-with-swaps",
-  "difficulty": "Medium",
-  "acRate": 66.7,
+  "date": "2026-12-03",
+  "id": "1203",
+  "title": "Sort Items by Groups Respecting Dependencies",
+  "slug": "sort-items-by-groups-respecting-dependencies",
+  "difficulty": "Hard",
+  "acRate": 69.1,
   "paid": false,
   "tags": [
-   "Array",
-   "Hash Table",
-   "String",
    "Depth-First Search",
    "Breadth-First Search",
-   "Union-Find",
-   "Sorting"
+   "Graph Theory",
+   "Topological Sort",
+   "Directed Acyclic Graph"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-03",
+   "id": "1203",
+   "title": "Sort Items by Groups Respecting Dependencies",
+   "slug": "sort-items-by-groups-respecting-dependencies",
+   "difficulty": "Hard",
+   "acRate": 69.1,
+   "paid": false,
+   "tags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Directed Acyclic Graph"
+   ]
+  },
   {
    "date": "2026-12-02",
    "id": "1202",
