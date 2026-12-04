@@ -1,22 +1,32 @@
 {
- "updated": "2026-12-03T07:42:28.388Z",
+ "updated": "2026-12-04T00:55:10.567Z",
  "daily": {
-  "date": "2026-12-03",
-  "id": "1203",
-  "title": "Sort Items by Groups Respecting Dependencies",
-  "slug": "sort-items-by-groups-respecting-dependencies",
-  "difficulty": "Hard",
-  "acRate": 69.1,
+  "date": "2026-12-04",
+  "id": "3884",
+  "title": "First Matching Character From Both Ends",
+  "slug": "first-matching-character-from-both-ends",
+  "difficulty": "Easy",
+  "acRate": 82.2,
   "paid": false,
   "tags": [
-   "Depth-First Search",
-   "Breadth-First Search",
-   "Graph Theory",
-   "Topological Sort",
-   "Directed Acyclic Graph"
+   "Two Pointers",
+   "String"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-04",
+   "id": "3884",
+   "title": "First Matching Character From Both Ends",
+   "slug": "first-matching-character-from-both-ends",
+   "difficulty": "Easy",
+   "acRate": 82.2,
+   "paid": false,
+   "tags": [
+    "Two Pointers",
+    "String"
+   ]
+  },
   {
    "date": "2026-12-03",
    "id": "1203",
