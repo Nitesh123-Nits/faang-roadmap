@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T00:55:10.567Z",
+ "updated": "2026-12-04T14:59:11.866Z",
  "daily": {
   "date": "2026-12-04",
   "id": "3884",
   "title": "First Matching Character From Both Ends",
   "slug": "first-matching-character-from-both-ends",
   "difficulty": "Easy",
-  "acRate": 82.2,
+  "acRate": 85.9,
   "paid": false,
   "tags": [
    "Two Pointers",
@@ -20,7 +20,7 @@
    "title": "First Matching Character From Both Ends",
    "slug": "first-matching-character-from-both-ends",
    "difficulty": "Easy",
-   "acRate": 82.2,
+   "acRate": 85.9,
    "paid": false,
    "tags": [
     "Two Pointers",
