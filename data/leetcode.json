@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T15:45:31.352Z",
+ "updated": "2026-12-05T22:44:13.148Z",
  "daily": {
   "date": "2026-12-05",
   "id": "3561",
   "title": "Resulting String After Adjacent Removals",
   "slug": "resulting-string-after-adjacent-removals",
   "difficulty": "Medium",
-  "acRate": 69,
+  "acRate": 71.1,
   "paid": false,
   "tags": [
    "String",
@@ -21,7 +21,7 @@
    "title": "Resulting String After Adjacent Removals",
    "slug": "resulting-string-after-adjacent-removals",
    "difficulty": "Medium",
-   "acRate": 69,
+   "acRate": 71.1,
    "paid": false,
    "tags": [
     "String",
@@ -392,6 +392,46 @@
   ],
   "biweekly": [
    {
+    "slug": "biweekly-contest-197",
+    "no": 197,
+    "title": "Biweekly Contest 197",
+    "start": "2026-12-05T14:30:00.000Z",
+    "questions": [
+     {
+      "id": "4130",
+      "title": "Time Needed to Receive Candy",
+      "slug": "time-needed-to-receive-candy",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4131",
+      "title": "Decrypt the Message",
+      "slug": "decrypt-the-message",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4132",
+      "title": "Valid Prefix Sum Rearrangement",
+      "slug": "valid-prefix-sum-rearrangement",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4133",
+      "title": "Longest Mirror Subsequence",
+      "slug": "longest-mirror-subsequence",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
+   {
     "slug": "biweekly-contest-196",
     "no": 196,
     "title": "Biweekly Contest 196",
@@ -483,46 +523,6 @@
        "String Matching",
        "Number Theory"
       ]
-     }
-    ]
-   },
-   {
-    "slug": "biweekly-contest-194",
-    "no": 194,
-    "title": "Biweekly Contest 194",
-    "start": "2026-10-24T14:30:00.000Z",
-    "questions": [
-     {
-      "id": "4088",
-      "title": "Difference Between Peaks and Valleys",
-      "slug": "difference-between-peaks-and-valleys",
-      "credit": 3,
-      "difficulty": "Easy",
-      "tags": []
-     },
-     {
-      "id": "4089",
-      "title": "Count Subarrays With Loose Bounds",
-      "slug": "count-subarrays-with-loose-bounds",
-      "credit": 4,
-      "difficulty": "Medium",
-      "tags": []
-     },
-     {
-      "id": "4090",
-      "title": "Count Magical Substring Pairs I",
-      "slug": "count-magical-substring-pairs-i",
-      "credit": 5,
-      "difficulty": "Medium",
-      "tags": []
-     },
-     {
-      "id": "4091",
-      "title": "Count Magical Substring Pairs II",
-      "slug": "count-magical-substring-pairs-ii",
-      "credit": 6,
-      "difficulty": "Hard",
-      "tags": []
      }
     ]
    }
