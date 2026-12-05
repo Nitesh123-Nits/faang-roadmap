@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T07:27:11.581Z",
+ "updated": "2026-12-05T15:45:31.352Z",
  "daily": {
   "date": "2026-12-05",
   "id": "3561",
   "title": "Resulting String After Adjacent Removals",
   "slug": "resulting-string-after-adjacent-removals",
   "difficulty": "Medium",
-  "acRate": 65,
+  "acRate": 69,
   "paid": false,
   "tags": [
    "String",
@@ -21,7 +21,7 @@
    "title": "Resulting String After Adjacent Removals",
    "slug": "resulting-string-after-adjacent-removals",
    "difficulty": "Medium",
-   "acRate": 65,
+   "acRate": 69,
    "paid": false,
    "tags": [
     "String",
