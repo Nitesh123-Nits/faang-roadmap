@@ -1,19 +1,34 @@
 {
- "updated": "2026-12-04T14:59:11.866Z",
+ "updated": "2026-12-05T07:27:11.581Z",
  "daily": {
-  "date": "2026-12-04",
-  "id": "3884",
-  "title": "First Matching Character From Both Ends",
-  "slug": "first-matching-character-from-both-ends",
-  "difficulty": "Easy",
-  "acRate": 85.9,
+  "date": "2026-12-05",
+  "id": "3561",
+  "title": "Resulting String After Adjacent Removals",
+  "slug": "resulting-string-after-adjacent-removals",
+  "difficulty": "Medium",
+  "acRate": 65,
   "paid": false,
   "tags": [
-   "Two Pointers",
-   "String"
+   "String",
+   "Stack",
+   "Simulation"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-05",
+   "id": "3561",
+   "title": "Resulting String After Adjacent Removals",
+   "slug": "resulting-string-after-adjacent-removals",
+   "difficulty": "Medium",
+   "acRate": 65,
+   "paid": false,
+   "tags": [
+    "String",
+    "Stack",
+    "Simulation"
+   ]
+  },
   {
    "date": "2026-12-04",
    "id": "3884",
