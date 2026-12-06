@@ -1,20 +1,40 @@
 {
- "updated": "2026-12-05T22:44:13.148Z",
+ "updated": "2026-12-06T07:13:20.806Z",
  "daily": {
-  "date": "2026-12-05",
-  "id": "3561",
-  "title": "Resulting String After Adjacent Removals",
-  "slug": "resulting-string-after-adjacent-removals",
-  "difficulty": "Medium",
-  "acRate": 71.1,
+  "date": "2026-12-06",
+  "id": "2097",
+  "title": "Valid Arrangement of Pairs",
+  "slug": "valid-arrangement-of-pairs",
+  "difficulty": "Hard",
+  "acRate": 68.9,
   "paid": false,
   "tags": [
-   "String",
-   "Stack",
-   "Simulation"
+   "Array",
+   "Depth-First Search",
+   "Graph Theory",
+   "Eulerian Circuit",
+   "Eulerian Path",
+   "Semi-Eulerian Graph"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-06",
+   "id": "2097",
+   "title": "Valid Arrangement of Pairs",
+   "slug": "valid-arrangement-of-pairs",
+   "difficulty": "Hard",
+   "acRate": 68.9,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Depth-First Search",
+    "Graph Theory",
+    "Eulerian Circuit",
+    "Eulerian Path",
+    "Semi-Eulerian Graph"
+   ]
+  },
   {
    "date": "2026-12-05",
    "id": "3561",
@@ -112,6 +132,46 @@
  ],
  "contests": {
   "weekly": [
+   {
+    "slug": "weekly-contest-531",
+    "no": 531,
+    "title": "Weekly Contest 531",
+    "start": "2026-12-06T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4134",
+      "title": "K-Step Array Simulation",
+      "slug": "k-step-array-simulation",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4135",
+      "title": "Minimum Steps to Target Cell",
+      "slug": "minimum-steps-to-target-cell",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4136",
+      "title": "Minimum Operations to Make Array Palindromic",
+      "slug": "minimum-operations-to-make-array-palindromic",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4137",
+      "title": "Sort Array Using Prefix Reversals II",
+      "slug": "sort-array-using-prefix-reversals-ii",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
    {
     "slug": "weekly-contest-530",
     "no": 530,
@@ -346,46 +406,6 @@
        "Tree",
        "Depth-First Search"
       ]
-     }
-    ]
-   },
-   {
-    "slug": "weekly-contest-525",
-    "no": 525,
-    "title": "Weekly Contest 525",
-    "start": "2026-10-25T02:30:00.000Z",
-    "questions": [
-     {
-      "id": "4092",
-      "title": "Binary Digit Score",
-      "slug": "binary-digit-score",
-      "credit": 3,
-      "difficulty": "Easy",
-      "tags": []
-     },
-     {
-      "id": "4093",
-      "title": "Maximize Sum After At Most K Digit Rearrangements",
-      "slug": "maximize-sum-after-at-most-k-digit-rearrangements",
-      "credit": 4,
-      "difficulty": "Medium",
-      "tags": []
-     },
-     {
-      "id": "4094",
-      "title": "Count Frequency Staircase Subarrays I",
-      "slug": "count-frequency-staircase-subarrays-i",
-      "credit": 5,
-      "difficulty": "Medium",
-      "tags": []
-     },
-     {
-      "id": "4095",
-      "title": "Count Frequency Staircase Subarrays II",
-      "slug": "count-frequency-staircase-subarrays-ii",
-      "credit": 6,
-      "difficulty": "Hard",
-      "tags": []
      }
     ]
    }
