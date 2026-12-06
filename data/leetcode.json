@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T07:13:20.806Z",
+ "updated": "2026-12-06T13:42:51.367Z",
  "daily": {
   "date": "2026-12-06",
   "id": "2097",
   "title": "Valid Arrangement of Pairs",
   "slug": "valid-arrangement-of-pairs",
   "difficulty": "Hard",
-  "acRate": 68.9,
+  "acRate": 70.1,
   "paid": false,
   "tags": [
    "Array",
@@ -24,7 +24,7 @@
    "title": "Valid Arrangement of Pairs",
    "slug": "valid-arrangement-of-pairs",
    "difficulty": "Hard",
-   "acRate": 68.9,
+   "acRate": 70.1,
    "paid": false,
    "tags": [
     "Array",
