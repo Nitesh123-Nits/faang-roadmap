@@ -1,23 +1,34 @@
 {
- "updated": "2026-12-06T15:45:51.133Z",
+ "updated": "2026-12-07T07:48:38.639Z",
  "daily": {
-  "date": "2026-12-06",
-  "id": "2097",
-  "title": "Valid Arrangement of Pairs",
-  "slug": "valid-arrangement-of-pairs",
-  "difficulty": "Hard",
-  "acRate": 70.7,
+  "date": "2026-12-07",
+  "id": "2086",
+  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+  "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "difficulty": "Medium",
+  "acRate": 56.4,
   "paid": false,
   "tags": [
-   "Array",
-   "Depth-First Search",
-   "Graph Theory",
-   "Eulerian Circuit",
-   "Eulerian Path",
-   "Semi-Eulerian Graph"
+   "String",
+   "Dynamic Programming",
+   "Greedy"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-07",
+   "id": "2086",
+   "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+   "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+   "difficulty": "Medium",
+   "acRate": 56.4,
+   "paid": false,
+   "tags": [
+    "String",
+    "Dynamic Programming",
+    "Greedy"
+   ]
+  },
   {
    "date": "2026-12-06",
    "id": "2097",
