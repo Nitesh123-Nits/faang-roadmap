@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T10:46:56.643Z",
+ "updated": "2026-12-08T18:42:01.987Z",
  "daily": {
   "date": "2026-12-08",
   "id": "2256",
   "title": "Minimum Average Difference",
   "slug": "minimum-average-difference",
   "difficulty": "Medium",
-  "acRate": 48.5,
+  "acRate": 51.7,
   "paid": false,
   "tags": [
    "Array",
@@ -20,7 +20,7 @@
    "title": "Minimum Average Difference",
    "slug": "minimum-average-difference",
    "difficulty": "Medium",
-   "acRate": 48.5,
+   "acRate": 51.7,
    "paid": false,
    "tags": [
     "Array",
