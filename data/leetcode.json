@@ -1,20 +1,32 @@
 {
- "updated": "2026-12-07T19:50:07.515Z",
+ "updated": "2026-12-08T10:46:56.643Z",
  "daily": {
-  "date": "2026-12-07",
-  "id": "2086",
-  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
-  "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "date": "2026-12-08",
+  "id": "2256",
+  "title": "Minimum Average Difference",
+  "slug": "minimum-average-difference",
   "difficulty": "Medium",
-  "acRate": 62.3,
+  "acRate": 48.5,
   "paid": false,
   "tags": [
-   "String",
-   "Dynamic Programming",
-   "Greedy"
+   "Array",
+   "Prefix Sum"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-08",
+   "id": "2256",
+   "title": "Minimum Average Difference",
+   "slug": "minimum-average-difference",
+   "difficulty": "Medium",
+   "acRate": 48.5,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Prefix Sum"
+   ]
+  },
   {
    "date": "2026-12-07",
    "id": "2086",
