@@ -1,19 +1,36 @@
 {
- "updated": "2026-12-08T18:42:01.987Z",
+ "updated": "2026-12-09T11:02:00.206Z",
  "daily": {
-  "date": "2026-12-08",
-  "id": "2256",
-  "title": "Minimum Average Difference",
-  "slug": "minimum-average-difference",
-  "difficulty": "Medium",
-  "acRate": 51.7,
+  "date": "2026-12-09",
+  "id": "2301",
+  "title": "Match Substring After Replacement",
+  "slug": "match-substring-after-replacement",
+  "difficulty": "Hard",
+  "acRate": 58.8,
   "paid": false,
   "tags": [
    "Array",
-   "Prefix Sum"
+   "Hash Table",
+   "String",
+   "String Matching"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-09",
+   "id": "2301",
+   "title": "Match Substring After Replacement",
+   "slug": "match-substring-after-replacement",
+   "difficulty": "Hard",
+   "acRate": 58.8,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Hash Table",
+    "String",
+    "String Matching"
+   ]
+  },
   {
    "date": "2026-12-08",
    "id": "2256",
