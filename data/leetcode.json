@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T14:52:31.529Z",
+ "updated": "2026-12-11T23:42:01.675Z",
  "daily": {
   "date": "2026-12-11",
   "id": "3983",
   "title": "Subsequence After One Replacement",
   "slug": "subsequence-after-one-replacement",
   "difficulty": "Medium",
-  "acRate": 31.3,
+  "acRate": 35,
   "paid": false,
   "tags": [
    "Two Pointers",
@@ -20,7 +20,7 @@
    "title": "Subsequence After One Replacement",
    "slug": "subsequence-after-one-replacement",
    "difficulty": "Medium",
-   "acRate": 31.3,
+   "acRate": 35,
    "paid": false,
    "tags": [
     "Two Pointers",
