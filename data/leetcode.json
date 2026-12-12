@@ -1,19 +1,36 @@
 {
- "updated": "2026-12-11T23:42:01.675Z",
+ "updated": "2026-12-12T14:39:25.103Z",
  "daily": {
-  "date": "2026-12-11",
-  "id": "3983",
-  "title": "Subsequence After One Replacement",
-  "slug": "subsequence-after-one-replacement",
+  "date": "2026-12-12",
+  "id": "3732",
+  "title": "Maximum Product of Three Elements After One Replacement",
+  "slug": "maximum-product-of-three-elements-after-one-replacement",
   "difficulty": "Medium",
-  "acRate": 35,
+  "acRate": 62.1,
   "paid": false,
   "tags": [
-   "Two Pointers",
-   "String"
+   "Array",
+   "Math",
+   "Greedy",
+   "Sorting"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-12",
+   "id": "3732",
+   "title": "Maximum Product of Three Elements After One Replacement",
+   "slug": "maximum-product-of-three-elements-after-one-replacement",
+   "difficulty": "Medium",
+   "acRate": 62.1,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Math",
+    "Greedy",
+    "Sorting"
+   ]
+  },
   {
    "date": "2026-12-11",
    "id": "3983",
