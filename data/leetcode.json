@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T14:39:25.103Z",
+ "updated": "2026-12-12T22:24:30.584Z",
  "daily": {
   "date": "2026-12-12",
   "id": "3732",
   "title": "Maximum Product of Three Elements After One Replacement",
   "slug": "maximum-product-of-three-elements-after-one-replacement",
   "difficulty": "Medium",
-  "acRate": 62.1,
+  "acRate": 65.1,
   "paid": false,
   "tags": [
    "Array",
@@ -22,7 +22,7 @@
    "title": "Maximum Product of Three Elements After One Replacement",
    "slug": "maximum-product-of-three-elements-after-one-replacement",
    "difficulty": "Medium",
-   "acRate": 62.1,
+   "acRate": 65.1,
    "paid": false,
    "tags": [
     "Array",
