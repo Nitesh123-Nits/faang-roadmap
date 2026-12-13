@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T06:31:04.522Z",
+ "updated": "2026-12-13T13:09:11.643Z",
  "daily": {
   "date": "2026-12-13",
   "id": "1844",
   "title": "Replace All Digits with Characters",
   "slug": "replace-all-digits-with-characters",
   "difficulty": "Easy",
-  "acRate": 84.8,
+  "acRate": 86,
   "paid": false,
   "tags": [
    "String"
@@ -19,7 +19,7 @@
    "title": "Replace All Digits with Characters",
    "slug": "replace-all-digits-with-characters",
    "difficulty": "Easy",
-   "acRate": 84.8,
+   "acRate": 86,
    "paid": false,
    "tags": [
     "String"
