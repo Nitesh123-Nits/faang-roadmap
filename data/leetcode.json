@@ -1,21 +1,30 @@
 {
- "updated": "2026-12-12T22:24:30.584Z",
+ "updated": "2026-12-13T06:31:04.522Z",
  "daily": {
-  "date": "2026-12-12",
-  "id": "3732",
-  "title": "Maximum Product of Three Elements After One Replacement",
-  "slug": "maximum-product-of-three-elements-after-one-replacement",
-  "difficulty": "Medium",
-  "acRate": 65.1,
+  "date": "2026-12-13",
+  "id": "1844",
+  "title": "Replace All Digits with Characters",
+  "slug": "replace-all-digits-with-characters",
+  "difficulty": "Easy",
+  "acRate": 84.8,
   "paid": false,
   "tags": [
-   "Array",
-   "Math",
-   "Greedy",
-   "Sorting"
+   "String"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-13",
+   "id": "1844",
+   "title": "Replace All Digits with Characters",
+   "slug": "replace-all-digits-with-characters",
+   "difficulty": "Easy",
+   "acRate": 84.8,
+   "paid": false,
+   "tags": [
+    "String"
+   ]
+  },
   {
    "date": "2026-12-12",
    "id": "3732",
@@ -214,6 +223,46 @@
  ],
  "contests": {
   "weekly": [
+   {
+    "slug": "weekly-contest-532",
+    "no": 532,
+    "title": "Weekly Contest 532",
+    "start": "2026-12-13T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4139",
+      "title": "Longest Subsequence With Prime Differences I",
+      "slug": "longest-subsequence-with-prime-differences-i",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4140",
+      "title": "Count Pairs With Equal Digit Sum and Index Gap",
+      "slug": "count-pairs-with-equal-digit-sum-and-index-gap",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4141",
+      "title": "Longest Subsequence With Prime Differences II",
+      "slug": "longest-subsequence-with-prime-differences-ii",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4142",
+      "title": "Smallest Balanced Split Queries",
+      "slug": "smallest-balanced-split-queries",
+      "credit": 6,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
    {
     "slug": "weekly-contest-531",
     "no": 531,
@@ -429,64 +478,6 @@
        "String Matching",
        "Counting",
        "Hash Function"
-      ]
-     }
-    ]
-   },
-   {
-    "slug": "weekly-contest-526",
-    "no": 526,
-    "title": "Weekly Contest 526",
-    "start": "2026-11-01T02:30:00.000Z",
-    "questions": [
-     {
-      "id": "4097",
-      "title": "Minimum Value of Merged Integers",
-      "slug": "minimum-value-of-merged-integers",
-      "credit": 3,
-      "difficulty": "Easy",
-      "tags": []
-     },
-     {
-      "id": "4098",
-      "title": "Minimize the Maximum Value of GCD-Connected Array",
-      "slug": "minimize-the-maximum-value-of-gcd-connected-array",
-      "credit": 5,
-      "difficulty": "Medium",
-      "tags": [
-       "Math",
-       "Greedy",
-       "Number Theory"
-      ]
-     },
-     {
-      "id": "4099",
-      "title": "Minimum Operations to Sort With Locked Indices",
-      "slug": "minimum-operations-to-sort-with-locked-indices",
-      "credit": 5,
-      "difficulty": "Medium",
-      "tags": [
-       "Array",
-       "Divide and Conquer",
-       "Greedy",
-       "Binary Indexed Tree",
-       "Segment Tree",
-       "Sorting",
-       "Merge Sort"
-      ]
-     },
-     {
-      "id": "4100",
-      "title": "Minimum Cost Path With Even XOR Parity",
-      "slug": "minimum-cost-path-with-even-xor-parity",
-      "credit": 6,
-      "difficulty": "Hard",
-      "tags": [
-       "Array",
-       "Dynamic Programming",
-       "Bit Manipulation",
-       "Tree",
-       "Depth-First Search"
       ]
      }
     ]
