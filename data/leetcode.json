@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T02:02:17.564Z",
+ "updated": "2026-12-15T19:24:21.442Z",
  "daily": {
   "date": "2026-12-15",
   "id": "1992",
   "title": "Find All Groups of Farmland",
   "slug": "find-all-groups-of-farmland",
   "difficulty": "Medium",
-  "acRate": 75.8,
+  "acRate": 78.6,
   "paid": false,
   "tags": [
    "Array",
@@ -22,7 +22,7 @@
    "title": "Find All Groups of Farmland",
    "slug": "find-all-groups-of-farmland",
    "difficulty": "Medium",
-   "acRate": 75.8,
+   "acRate": 78.6,
    "paid": false,
    "tags": [
     "Array",
