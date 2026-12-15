@@ -1,20 +1,36 @@
 {
- "updated": "2026-12-14T13:50:24.071Z",
+ "updated": "2026-12-15T02:02:17.564Z",
  "daily": {
-  "date": "2026-12-14",
-  "id": "2088",
-  "title": "Count Fertile Pyramids in a Land",
-  "slug": "count-fertile-pyramids-in-a-land",
-  "difficulty": "Hard",
-  "acRate": 79.6,
+  "date": "2026-12-15",
+  "id": "1992",
+  "title": "Find All Groups of Farmland",
+  "slug": "find-all-groups-of-farmland",
+  "difficulty": "Medium",
+  "acRate": 75.8,
   "paid": false,
   "tags": [
    "Array",
-   "Dynamic Programming",
+   "Depth-First Search",
+   "Breadth-First Search",
    "Matrix"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-15",
+   "id": "1992",
+   "title": "Find All Groups of Farmland",
+   "slug": "find-all-groups-of-farmland",
+   "difficulty": "Medium",
+   "acRate": 75.8,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Matrix"
+   ]
+  },
   {
    "date": "2026-12-14",
    "id": "2088",
