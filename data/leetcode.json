@@ -1,21 +1,32 @@
 {
- "updated": "2026-12-15T19:24:21.442Z",
+ "updated": "2026-12-16T02:27:05.986Z",
  "daily": {
-  "date": "2026-12-15",
-  "id": "1992",
-  "title": "Find All Groups of Farmland",
-  "slug": "find-all-groups-of-farmland",
+  "date": "2026-12-16",
+  "id": "3738",
+  "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+  "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
   "difficulty": "Medium",
-  "acRate": 78.6,
+  "acRate": 27.3,
   "paid": false,
   "tags": [
    "Array",
-   "Depth-First Search",
-   "Breadth-First Search",
-   "Matrix"
+   "Dynamic Programming"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-16",
+   "id": "3738",
+   "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+   "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+   "difficulty": "Medium",
+   "acRate": 27.3,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Dynamic Programming"
+   ]
+  },
   {
    "date": "2026-12-15",
    "id": "1992",
