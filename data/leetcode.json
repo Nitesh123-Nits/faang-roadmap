@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T11:40:28.477Z",
+ "updated": "2026-12-16T17:22:39.776Z",
  "daily": {
   "date": "2026-12-16",
   "id": "3738",
   "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
   "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
   "difficulty": "Medium",
-  "acRate": 37.3,
+  "acRate": 42.7,
   "paid": false,
   "tags": [
    "Array",
@@ -20,7 +20,7 @@
    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
    "difficulty": "Medium",
-   "acRate": 37.3,
+   "acRate": 42.7,
    "paid": false,
    "tags": [
     "Array",
