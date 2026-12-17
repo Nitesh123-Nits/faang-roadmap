@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T05:38:00.564Z",
+ "updated": "2026-12-17T13:21:39.876Z",
  "daily": {
   "date": "2026-12-17",
   "id": "3872",
   "title": "Longest Arithmetic Sequence After Changing At Most One Element",
   "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
   "difficulty": "Medium",
-  "acRate": 32.6,
+  "acRate": 41.3,
   "paid": false,
   "tags": [
    "Array",
@@ -20,7 +20,7 @@
    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
    "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
    "difficulty": "Medium",
-   "acRate": 32.6,
+   "acRate": 41.3,
    "paid": false,
    "tags": [
     "Array",
