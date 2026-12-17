@@ -1,19 +1,32 @@
 {
- "updated": "2026-12-16T17:22:39.776Z",
+ "updated": "2026-12-17T05:38:00.564Z",
  "daily": {
-  "date": "2026-12-16",
-  "id": "3738",
-  "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-  "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+  "date": "2026-12-17",
+  "id": "3872",
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
   "difficulty": "Medium",
-  "acRate": 42.7,
+  "acRate": 32.6,
   "paid": false,
   "tags": [
    "Array",
-   "Dynamic Programming"
+   "Enumeration"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-17",
+   "id": "3872",
+   "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+   "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+   "difficulty": "Medium",
+   "acRate": 32.6,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Enumeration"
+   ]
+  },
   {
    "date": "2026-12-16",
    "id": "3738",
