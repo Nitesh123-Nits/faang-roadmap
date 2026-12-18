@@ -1,19 +1,36 @@
 {
- "updated": "2026-12-17T13:21:39.876Z",
+ "updated": "2026-12-18T05:01:52.737Z",
  "daily": {
-  "date": "2026-12-17",
-  "id": "3872",
-  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
-  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
-  "difficulty": "Medium",
-  "acRate": 41.3,
+  "date": "2026-12-18",
+  "id": "3500",
+  "title": "Minimum Cost to Divide Array Into Subarrays",
+  "slug": "minimum-cost-to-divide-array-into-subarrays",
+  "difficulty": "Hard",
+  "acRate": 47.1,
   "paid": false,
   "tags": [
    "Array",
-   "Enumeration"
+   "Dynamic Programming",
+   "Prefix Sum",
+   "Li Chao Tree"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-18",
+   "id": "3500",
+   "title": "Minimum Cost to Divide Array Into Subarrays",
+   "slug": "minimum-cost-to-divide-array-into-subarrays",
+   "difficulty": "Hard",
+   "acRate": 47.1,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Prefix Sum",
+    "Li Chao Tree"
+   ]
+  },
   {
    "date": "2026-12-17",
    "id": "3872",
