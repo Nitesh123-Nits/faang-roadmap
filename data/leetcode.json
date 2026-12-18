@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T05:01:52.737Z",
+ "updated": "2026-12-18T12:57:03.495Z",
  "daily": {
   "date": "2026-12-18",
   "id": "3500",
   "title": "Minimum Cost to Divide Array Into Subarrays",
   "slug": "minimum-cost-to-divide-array-into-subarrays",
   "difficulty": "Hard",
-  "acRate": 47.1,
+  "acRate": 59.4,
   "paid": false,
   "tags": [
    "Array",
@@ -22,7 +22,7 @@
    "title": "Minimum Cost to Divide Array Into Subarrays",
    "slug": "minimum-cost-to-divide-array-into-subarrays",
    "difficulty": "Hard",
-   "acRate": 47.1,
+   "acRate": 59.4,
    "paid": false,
    "tags": [
     "Array",
