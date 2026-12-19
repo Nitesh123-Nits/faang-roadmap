@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T04:54:29.054Z",
+ "updated": "2026-12-19T12:26:13.211Z",
  "daily": {
   "date": "2026-12-19",
   "id": "1961",
   "title": "Check If String Is a Prefix of Array",
   "slug": "check-if-string-is-a-prefix-of-array",
   "difficulty": "Easy",
-  "acRate": 55.2,
+  "acRate": 58,
   "paid": false,
   "tags": [
    "Array",
@@ -21,7 +21,7 @@
    "title": "Check If String Is a Prefix of Array",
    "slug": "check-if-string-is-a-prefix-of-array",
    "difficulty": "Easy",
-   "acRate": 55.2,
+   "acRate": 58,
    "paid": false,
    "tags": [
     "Array",
