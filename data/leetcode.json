@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T12:26:13.211Z",
+ "updated": "2026-12-19T19:53:44.714Z",
  "daily": {
   "date": "2026-12-19",
   "id": "1961",
   "title": "Check If String Is a Prefix of Array",
   "slug": "check-if-string-is-a-prefix-of-array",
   "difficulty": "Easy",
-  "acRate": 58,
+  "acRate": 60.9,
   "paid": false,
   "tags": [
    "Array",
@@ -21,7 +21,7 @@
    "title": "Check If String Is a Prefix of Array",
    "slug": "check-if-string-is-a-prefix-of-array",
    "difficulty": "Easy",
-   "acRate": 58,
+   "acRate": 60.9,
    "paid": false,
    "tags": [
     "Array",
@@ -571,6 +571,46 @@
   ],
   "biweekly": [
    {
+    "slug": "biweekly-contest-198",
+    "no": 198,
+    "title": "Biweekly Contest 198",
+    "start": "2026-12-19T14:30:00.000Z",
+    "questions": [
+     {
+      "id": "4144",
+      "title": "Sum of Subarray Extremum Ratios I",
+      "slug": "sum-of-subarray-extremum-ratios-i",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4145",
+      "title": "Count Subarrays With Exactly Two Equal Endpoints",
+      "slug": "count-subarrays-with-exactly-two-equal-endpoints",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4146",
+      "title": "Maximum Score With Switching and Decay Penalties I",
+      "slug": "maximum-score-with-switching-and-decay-penalties-i",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4147",
+      "title": "Sum of Subarray Extremum Ratios II",
+      "slug": "sum-of-subarray-extremum-ratios-ii",
+      "credit": 7,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
+   {
     "slug": "biweekly-contest-197",
     "no": 197,
     "title": "Biweekly Contest 197",
@@ -647,61 +687,6 @@
       "credit": 6,
       "difficulty": "Hard",
       "tags": []
-     }
-    ]
-   },
-   {
-    "slug": "biweekly-contest-195",
-    "no": 195,
-    "title": "Biweekly Contest 195",
-    "start": "2026-11-07T14:30:00.000Z",
-    "questions": [
-     {
-      "id": "4102",
-      "title": "Count Valid Substrings I",
-      "slug": "count-valid-substrings-i",
-      "credit": 4,
-      "difficulty": "Medium",
-      "tags": [
-       "String",
-       "Enumeration"
-      ]
-     },
-     {
-      "id": "4103",
-      "title": "Remove Elements by Type and Color",
-      "slug": "remove-elements-by-type-and-color",
-      "credit": 4,
-      "difficulty": "Medium",
-      "tags": [
-       "Array",
-       "Stack"
-      ]
-     },
-     {
-      "id": "4104",
-      "title": "Count Valid Substrings II",
-      "slug": "count-valid-substrings-ii",
-      "credit": 5,
-      "difficulty": "Medium",
-      "tags": [
-       "Hash Table",
-       "String",
-       "Enumeration"
-      ]
-     },
-     {
-      "id": "4105",
-      "title": "Repeated String Match II",
-      "slug": "repeated-string-match-ii",
-      "credit": 6,
-      "difficulty": "Hard",
-      "tags": [
-       "Math",
-       "String",
-       "String Matching",
-       "Number Theory"
-      ]
      }
     ]
    }
