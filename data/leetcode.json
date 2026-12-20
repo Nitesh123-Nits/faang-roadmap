@@ -1,20 +1,34 @@
 {
- "updated": "2026-12-19T19:53:44.714Z",
+ "updated": "2026-12-20T04:44:28.486Z",
  "daily": {
-  "date": "2026-12-19",
-  "id": "1961",
-  "title": "Check If String Is a Prefix of Array",
-  "slug": "check-if-string-is-a-prefix-of-array",
-  "difficulty": "Easy",
-  "acRate": 60.9,
+  "date": "2026-12-20",
+  "id": "2104",
+  "title": "Sum of Subarray Ranges",
+  "slug": "sum-of-subarray-ranges",
+  "difficulty": "Medium",
+  "acRate": 63,
   "paid": false,
   "tags": [
    "Array",
-   "Two Pointers",
-   "String"
+   "Stack",
+   "Monotonic Stack"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-20",
+   "id": "2104",
+   "title": "Sum of Subarray Ranges",
+   "slug": "sum-of-subarray-ranges",
+   "difficulty": "Medium",
+   "acRate": 63,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Stack",
+    "Monotonic Stack"
+   ]
+  },
   {
    "date": "2026-12-19",
    "id": "1961",
@@ -310,6 +324,46 @@
  "contests": {
   "weekly": [
    {
+    "slug": "weekly-contest-533",
+    "no": 533,
+    "title": "Weekly Contest 533",
+    "start": "2026-12-20T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4148",
+      "title": "Total Character Score",
+      "slug": "total-character-score",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4149",
+      "title": "Sum of Subarray Extremum Ratios III",
+      "slug": "sum-of-subarray-extremum-ratios-iii",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4150",
+      "title": "Count Good Arrays",
+      "slug": "count-good-arrays",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4151",
+      "title": "Sum of Subarray Extremum Ratios IV",
+      "slug": "sum-of-subarray-extremum-ratios-iv",
+      "credit": 7,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
+   {
     "slug": "weekly-contest-532",
     "no": 532,
     "title": "Weekly Contest 532",
@@ -506,65 +560,6 @@
       "credit": 6,
       "difficulty": "Hard",
       "tags": []
-     }
-    ]
-   },
-   {
-    "slug": "weekly-contest-527",
-    "no": 527,
-    "title": "Weekly Contest 527",
-    "start": "2026-11-08T02:30:00.000Z",
-    "questions": [
-     {
-      "id": "4106",
-      "title": "Find Mismatched Segments Between Two Strings",
-      "slug": "find-mismatched-segments-between-two-strings",
-      "credit": 4,
-      "difficulty": "Medium",
-      "tags": [
-       "String"
-      ]
-     },
-     {
-      "id": "4107",
-      "title": "Count Valid Suffix Sorts I",
-      "slug": "count-valid-suffix-sorts-i",
-      "credit": 5,
-      "difficulty": "Medium",
-      "tags": [
-       "Array",
-       "Hash Table",
-       "Counting"
-      ]
-     },
-     {
-      "id": "4108",
-      "title": "Minimum Cost to Make Red Nodes Connected",
-      "slug": "minimum-cost-to-make-red-nodes-connected",
-      "credit": 5,
-      "difficulty": "Medium",
-      "tags": [
-       "String",
-       "Dynamic Programming",
-       "Tree",
-       "Depth-First Search"
-      ]
-     },
-     {
-      "id": "4109",
-      "title": "Count Valid Suffix Sorts II",
-      "slug": "count-valid-suffix-sorts-ii",
-      "credit": 7,
-      "difficulty": "Hard",
-      "tags": [
-       "Array",
-       "Hash Table",
-       "Sliding Window",
-       "Rolling Hash",
-       "String Matching",
-       "Counting",
-       "Hash Function"
-      ]
      }
     ]
    }
