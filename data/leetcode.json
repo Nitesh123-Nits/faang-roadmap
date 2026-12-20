@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T10:15:14.581Z",
+ "updated": "2026-12-20T12:32:44.076Z",
  "daily": {
   "date": "2026-12-20",
   "id": "2104",
   "title": "Sum of Subarray Ranges",
   "slug": "sum-of-subarray-ranges",
   "difficulty": "Medium",
-  "acRate": 63.9,
+  "acRate": 64.1,
   "paid": false,
   "tags": [
    "Array",
@@ -21,7 +21,7 @@
    "title": "Sum of Subarray Ranges",
    "slug": "sum-of-subarray-ranges",
    "difficulty": "Medium",
-   "acRate": 63.9,
+   "acRate": 64.1,
    "paid": false,
    "tags": [
     "Array",
