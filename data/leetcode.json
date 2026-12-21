@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T05:15:09.324Z",
+ "updated": "2026-12-21T15:41:02.787Z",
  "daily": {
   "date": "2026-12-21",
   "id": "2060",
   "title": "Check if an Original String Exists Given Two Encoded Strings",
   "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
   "difficulty": "Hard",
-  "acRate": 51.8,
+  "acRate": 61.4,
   "paid": false,
   "tags": [
    "String",
@@ -20,7 +20,7 @@
    "title": "Check if an Original String Exists Given Two Encoded Strings",
    "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
    "difficulty": "Hard",
-   "acRate": 51.8,
+   "acRate": 61.4,
    "paid": false,
    "tags": [
     "String",
