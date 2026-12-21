@@ -1,20 +1,32 @@
 {
- "updated": "2026-12-20T12:32:44.076Z",
+ "updated": "2026-12-21T05:15:09.324Z",
  "daily": {
-  "date": "2026-12-20",
-  "id": "2104",
-  "title": "Sum of Subarray Ranges",
-  "slug": "sum-of-subarray-ranges",
-  "difficulty": "Medium",
-  "acRate": 64.1,
+  "date": "2026-12-21",
+  "id": "2060",
+  "title": "Check if an Original String Exists Given Two Encoded Strings",
+  "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+  "difficulty": "Hard",
+  "acRate": 51.8,
   "paid": false,
   "tags": [
-   "Array",
-   "Stack",
-   "Monotonic Stack"
+   "String",
+   "Dynamic Programming"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-21",
+   "id": "2060",
+   "title": "Check if an Original String Exists Given Two Encoded Strings",
+   "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+   "difficulty": "Hard",
+   "acRate": 51.8,
+   "paid": false,
+   "tags": [
+    "String",
+    "Dynamic Programming"
+   ]
+  },
   {
    "date": "2026-12-20",
    "id": "2104",
