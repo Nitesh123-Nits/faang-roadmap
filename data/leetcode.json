@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T06:32:07.641Z",
+ "updated": "2026-12-22T14:16:40.165Z",
  "daily": {
   "date": "2026-12-22",
   "id": "3545",
   "title": "Minimum Deletions for At Most K Distinct Characters",
   "slug": "minimum-deletions-for-at-most-k-distinct-characters",
   "difficulty": "Easy",
-  "acRate": 76.7,
+  "acRate": 79,
   "paid": false,
   "tags": [
    "Hash Table",
@@ -23,7 +23,7 @@
    "title": "Minimum Deletions for At Most K Distinct Characters",
    "slug": "minimum-deletions-for-at-most-k-distinct-characters",
    "difficulty": "Easy",
-   "acRate": 76.7,
+   "acRate": 79,
    "paid": false,
    "tags": [
     "Hash Table",
