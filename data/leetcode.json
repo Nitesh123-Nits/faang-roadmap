@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T05:47:59.395Z",
+ "updated": "2026-12-23T13:58:28.778Z",
  "daily": {
   "date": "2026-12-23",
   "id": "2262",
   "title": "Total Appeal of A String",
   "slug": "total-appeal-of-a-string",
   "difficulty": "Hard",
-  "acRate": 61,
+  "acRate": 64.5,
   "paid": false,
   "tags": [
    "Hash Table",
@@ -21,7 +21,7 @@
    "title": "Total Appeal of A String",
    "slug": "total-appeal-of-a-string",
    "difficulty": "Hard",
-   "acRate": 61,
+   "acRate": 64.5,
    "paid": false,
    "tags": [
     "Hash Table",
