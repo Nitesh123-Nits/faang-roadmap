@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T05:51:39.454Z",
+ "updated": "2026-12-24T14:01:38.655Z",
  "daily": {
   "date": "2026-12-24",
   "id": "319",
   "title": "Bulb Switcher",
   "slug": "bulb-switcher",
   "difficulty": "Medium",
-  "acRate": 57.6,
+  "acRate": 58.3,
   "paid": false,
   "tags": [
    "Math",
@@ -20,7 +20,7 @@
    "title": "Bulb Switcher",
    "slug": "bulb-switcher",
    "difficulty": "Medium",
-   "acRate": 57.6,
+   "acRate": 58.3,
    "paid": false,
    "tags": [
     "Math",
