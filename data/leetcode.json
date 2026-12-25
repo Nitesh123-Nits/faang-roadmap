@@ -1,19 +1,36 @@
 {
- "updated": "2026-12-24T14:01:38.655Z",
+ "updated": "2026-12-25T05:43:02.808Z",
  "daily": {
-  "date": "2026-12-24",
-  "id": "319",
-  "title": "Bulb Switcher",
-  "slug": "bulb-switcher",
+  "date": "2026-12-25",
+  "id": "672",
+  "title": "Bulb Switcher II",
+  "slug": "bulb-switcher-ii",
   "difficulty": "Medium",
-  "acRate": 58.3,
+  "acRate": 56.2,
   "paid": false,
   "tags": [
    "Math",
-   "Brainteaser"
+   "Bit Manipulation",
+   "Depth-First Search",
+   "Breadth-First Search"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-25",
+   "id": "672",
+   "title": "Bulb Switcher II",
+   "slug": "bulb-switcher-ii",
+   "difficulty": "Medium",
+   "acRate": 56.2,
+   "paid": false,
+   "tags": [
+    "Math",
+    "Bit Manipulation",
+    "Depth-First Search",
+    "Breadth-First Search"
+   ]
+  },
   {
    "date": "2026-12-24",
    "id": "319",
