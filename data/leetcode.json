@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T05:38:23.948Z",
+ "updated": "2026-12-26T13:22:27.119Z",
  "daily": {
   "date": "2026-12-26",
   "id": "3842",
   "title": "Toggle Light Bulbs",
   "slug": "toggle-light-bulbs",
   "difficulty": "Easy",
-  "acRate": 74.4,
+  "acRate": 76.8,
   "paid": false,
   "tags": [
    "Array",
@@ -22,7 +22,7 @@
    "title": "Toggle Light Bulbs",
    "slug": "toggle-light-bulbs",
    "difficulty": "Easy",
-   "acRate": 74.4,
+   "acRate": 76.8,
    "paid": false,
    "tags": [
     "Array",
