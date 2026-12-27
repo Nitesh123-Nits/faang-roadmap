@@ -1,21 +1,34 @@
 {
- "updated": "2026-12-26T20:12:19.319Z",
+ "updated": "2026-12-27T05:28:36.814Z",
  "daily": {
-  "date": "2026-12-26",
-  "id": "3842",
-  "title": "Toggle Light Bulbs",
-  "slug": "toggle-light-bulbs",
+  "date": "2026-12-27",
+  "id": "3894",
+  "title": "Traffic Signal Color",
+  "slug": "traffic-signal-color",
   "difficulty": "Easy",
-  "acRate": 78.3,
+  "acRate": 85.3,
   "paid": false,
   "tags": [
-   "Array",
-   "Hash Table",
-   "Sorting",
+   "Math",
+   "String",
    "Simulation"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-27",
+   "id": "3894",
+   "title": "Traffic Signal Color",
+   "slug": "traffic-signal-color",
+   "difficulty": "Easy",
+   "acRate": 85.3,
+   "paid": false,
+   "tags": [
+    "Math",
+    "String",
+    "Simulation"
+   ]
+  },
   {
    "date": "2026-12-26",
    "id": "3842",
@@ -411,6 +424,46 @@
  "contests": {
   "weekly": [
    {
+    "slug": "weekly-contest-534",
+    "no": 534,
+    "title": "Weekly Contest 534",
+    "start": "2026-12-27T02:30:00.000Z",
+    "questions": [
+     {
+      "id": "4153",
+      "title": "Maximum Reachable Level",
+      "slug": "maximum-reachable-level",
+      "credit": 3,
+      "difficulty": "Easy",
+      "tags": []
+     },
+     {
+      "id": "4154",
+      "title": "Permutation Difference Between Two Strings II",
+      "slug": "permutation-difference-between-two-strings-ii",
+      "credit": 4,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4155",
+      "title": "Number of Subarrays With Bitwise AND Equal to GCD I",
+      "slug": "number-of-subarrays-with-bitwise-and-equal-to-gcd-i",
+      "credit": 5,
+      "difficulty": "Medium",
+      "tags": []
+     },
+     {
+      "id": "4156",
+      "title": "Number of Subarrays With Bitwise AND Equal to GCD II",
+      "slug": "number-of-subarrays-with-bitwise-and-equal-to-gcd-ii",
+      "credit": 7,
+      "difficulty": "Hard",
+      "tags": []
+     }
+    ]
+   },
+   {
     "slug": "weekly-contest-533",
     "no": 533,
     "title": "Weekly Contest 533",
@@ -604,46 +657,6 @@
       "id": "4123",
       "title": "Minimum Cost to Delete Array",
       "slug": "minimum-cost-to-delete-array",
-      "credit": 6,
-      "difficulty": "Hard",
-      "tags": []
-     }
-    ]
-   },
-   {
-    "slug": "weekly-contest-528",
-    "no": 528,
-    "title": "Weekly Contest 528",
-    "start": "2026-11-15T02:30:00.000Z",
-    "questions": [
-     {
-      "id": "4111",
-      "title": "Count Consistent Subarrays I",
-      "slug": "count-consistent-subarrays-i",
-      "credit": 3,
-      "difficulty": "Easy",
-      "tags": []
-     },
-     {
-      "id": "4112",
-      "title": "Maximize Score After Zeroing Subtrees",
-      "slug": "maximize-score-after-zeroing-subtrees",
-      "credit": 4,
-      "difficulty": "Medium",
-      "tags": []
-     },
-     {
-      "id": "4113",
-      "title": "Game of Divisible Sums",
-      "slug": "game-of-divisible-sums",
-      "credit": 5,
-      "difficulty": "Medium",
-      "tags": []
-     },
-     {
-      "id": "4114",
-      "title": "Count Consistent Subarrays II",
-      "slug": "count-consistent-subarrays-ii",
       "credit": 6,
       "difficulty": "Hard",
       "tags": []
