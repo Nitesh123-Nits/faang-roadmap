@@ -1,20 +1,32 @@
 {
- "updated": "2026-12-27T13:31:50.970Z",
+ "updated": "2026-12-28T05:57:52.187Z",
  "daily": {
-  "date": "2026-12-27",
-  "id": "3894",
-  "title": "Traffic Signal Color",
-  "slug": "traffic-signal-color",
-  "difficulty": "Easy",
-  "acRate": 86.9,
+  "date": "2026-12-28",
+  "id": "3964",
+  "title": "Minimum Lights to Illuminate a Road",
+  "slug": "minimum-lights-to-illuminate-a-road",
+  "difficulty": "Medium",
+  "acRate": 44.1,
   "paid": false,
   "tags": [
-   "Math",
-   "String",
-   "Simulation"
+   "Array",
+   "Prefix Sum"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-28",
+   "id": "3964",
+   "title": "Minimum Lights to Illuminate a Road",
+   "slug": "minimum-lights-to-illuminate-a-road",
+   "difficulty": "Medium",
+   "acRate": 44.1,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Prefix Sum"
+   ]
+  },
   {
    "date": "2026-12-27",
    "id": "3894",
