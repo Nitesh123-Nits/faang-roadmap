@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T05:57:52.187Z",
+ "updated": "2026-12-28T16:53:31.001Z",
  "daily": {
   "date": "2026-12-28",
   "id": "3964",
   "title": "Minimum Lights to Illuminate a Road",
   "slug": "minimum-lights-to-illuminate-a-road",
   "difficulty": "Medium",
-  "acRate": 44.1,
+  "acRate": 50.2,
   "paid": false,
   "tags": [
    "Array",
@@ -20,7 +20,7 @@
    "title": "Minimum Lights to Illuminate a Road",
    "slug": "minimum-lights-to-illuminate-a-road",
    "difficulty": "Medium",
-   "acRate": 44.1,
+   "acRate": 50.2,
    "paid": false,
    "tags": [
     "Array",
