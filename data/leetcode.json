@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T06:55:08.884Z",
+ "updated": "2026-12-29T15:10:42.420Z",
  "daily": {
   "date": "2026-12-29",
   "id": "3530",
   "title": "Maximum Profit from Valid Topological Order in DAG",
   "slug": "maximum-profit-from-valid-topological-order-in-dag",
   "difficulty": "Hard",
-  "acRate": 51.3,
+  "acRate": 59.9,
   "paid": false,
   "tags": [
    "Array",
@@ -24,7 +24,7 @@
    "title": "Maximum Profit from Valid Topological Order in DAG",
    "slug": "maximum-profit-from-valid-topological-order-in-dag",
    "difficulty": "Hard",
-   "acRate": 51.3,
+   "acRate": 59.9,
    "paid": false,
    "tags": [
     "Array",
