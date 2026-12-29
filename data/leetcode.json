@@ -1,19 +1,40 @@
 {
- "updated": "2026-12-28T16:53:31.001Z",
+ "updated": "2026-12-29T06:55:08.884Z",
  "daily": {
-  "date": "2026-12-28",
-  "id": "3964",
-  "title": "Minimum Lights to Illuminate a Road",
-  "slug": "minimum-lights-to-illuminate-a-road",
-  "difficulty": "Medium",
-  "acRate": 50.2,
+  "date": "2026-12-29",
+  "id": "3530",
+  "title": "Maximum Profit from Valid Topological Order in DAG",
+  "slug": "maximum-profit-from-valid-topological-order-in-dag",
+  "difficulty": "Hard",
+  "acRate": 51.3,
   "paid": false,
   "tags": [
    "Array",
-   "Prefix Sum"
+   "Dynamic Programming",
+   "Bit Manipulation",
+   "Graph Theory",
+   "Topological Sort",
+   "Bitmask"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-29",
+   "id": "3530",
+   "title": "Maximum Profit from Valid Topological Order in DAG",
+   "slug": "maximum-profit-from-valid-topological-order-in-dag",
+   "difficulty": "Hard",
+   "acRate": 51.3,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Bit Manipulation",
+    "Graph Theory",
+    "Topological Sort",
+    "Bitmask"
+   ]
+  },
   {
    "date": "2026-12-28",
    "id": "3964",
