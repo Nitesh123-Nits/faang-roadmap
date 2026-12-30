@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T05:58:39.604Z",
+ "updated": "2026-12-30T14:29:52.841Z",
  "daily": {
   "date": "2026-12-30",
   "id": "2053",
   "title": "Kth Distinct String in an Array",
   "slug": "kth-distinct-string-in-an-array",
   "difficulty": "Easy",
-  "acRate": 82.9,
+  "acRate": 83.7,
   "paid": false,
   "tags": [
    "Array",
@@ -22,7 +22,7 @@
    "title": "Kth Distinct String in an Array",
    "slug": "kth-distinct-string-in-an-array",
    "difficulty": "Easy",
-   "acRate": 82.9,
+   "acRate": 83.7,
    "paid": false,
    "tags": [
     "Array",
