@@ -1,23 +1,36 @@
 {
- "updated": "2026-12-29T15:10:42.420Z",
+ "updated": "2026-12-30T05:58:39.604Z",
  "daily": {
-  "date": "2026-12-29",
-  "id": "3530",
-  "title": "Maximum Profit from Valid Topological Order in DAG",
-  "slug": "maximum-profit-from-valid-topological-order-in-dag",
-  "difficulty": "Hard",
-  "acRate": 59.9,
+  "date": "2026-12-30",
+  "id": "2053",
+  "title": "Kth Distinct String in an Array",
+  "slug": "kth-distinct-string-in-an-array",
+  "difficulty": "Easy",
+  "acRate": 82.9,
   "paid": false,
   "tags": [
    "Array",
-   "Dynamic Programming",
-   "Bit Manipulation",
-   "Graph Theory",
-   "Topological Sort",
-   "Bitmask"
+   "Hash Table",
+   "String",
+   "Counting"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-30",
+   "id": "2053",
+   "title": "Kth Distinct String in an Array",
+   "slug": "kth-distinct-string-in-an-array",
+   "difficulty": "Easy",
+   "acRate": 82.9,
+   "paid": false,
+   "tags": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Counting"
+   ]
+  },
   {
    "date": "2026-12-29",
    "id": "3530",
@@ -437,20 +450,6 @@
     "Euclidean Algorithm",
     "Greatest Common Divisor",
     "Inclusion-Exclusion Principle"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "id": "1357",
-   "title": "Apply Discount Every n Orders",
-   "slug": "apply-discount-every-n-orders",
-   "difficulty": "Medium",
-   "acRate": 74.2,
-   "paid": false,
-   "tags": [
-    "Array",
-    "Hash Table",
-    "Design"
    ]
   }
  ],
