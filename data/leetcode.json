@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T05:59:56.623Z",
+ "updated": "2026-12-31T14:41:52.800Z",
  "daily": {
   "date": "2026-12-31",
   "id": "1791",
   "title": "Find Center of Star Graph",
   "slug": "find-center-of-star-graph",
   "difficulty": "Easy",
-  "acRate": 86.9,
+  "acRate": 87.3,
   "paid": false,
   "tags": [
    "Graph Theory"
@@ -19,7 +19,7 @@
    "title": "Find Center of Star Graph",
    "slug": "find-center-of-star-graph",
    "difficulty": "Easy",
-   "acRate": 86.9,
+   "acRate": 87.3,
    "paid": false,
    "tags": [
     "Graph Theory"
