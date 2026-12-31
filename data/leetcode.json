@@ -1,21 +1,30 @@
 {
- "updated": "2026-12-30T14:29:52.841Z",
+ "updated": "2026-12-31T05:59:56.623Z",
  "daily": {
-  "date": "2026-12-30",
-  "id": "2053",
-  "title": "Kth Distinct String in an Array",
-  "slug": "kth-distinct-string-in-an-array",
+  "date": "2026-12-31",
+  "id": "1791",
+  "title": "Find Center of Star Graph",
+  "slug": "find-center-of-star-graph",
   "difficulty": "Easy",
-  "acRate": 83.7,
+  "acRate": 86.9,
   "paid": false,
   "tags": [
-   "Array",
-   "Hash Table",
-   "String",
-   "Counting"
+   "Graph Theory"
   ]
  },
  "dailies": [
+  {
+   "date": "2026-12-31",
+   "id": "1791",
+   "title": "Find Center of Star Graph",
+   "slug": "find-center-of-star-graph",
+   "difficulty": "Easy",
+   "acRate": 86.9,
+   "paid": false,
+   "tags": [
+    "Graph Theory"
+   ]
+  },
   {
    "date": "2026-12-30",
    "id": "2053",
@@ -431,25 +440,6 @@
     "Breadth-First Search",
     "Union-Find",
     "Sorting"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "id": "1201",
-   "title": "Ugly Number III",
-   "slug": "ugly-number-iii",
-   "difficulty": "Medium",
-   "acRate": 41.5,
-   "paid": false,
-   "tags": [
-    "Math",
-    "Binary Search",
-    "Combinatorics",
-    "Number Theory",
-    "Least Common Multiple",
-    "Euclidean Algorithm",
-    "Greatest Common Divisor",
-    "Inclusion-Exclusion Principle"
    ]
   }
  ],
