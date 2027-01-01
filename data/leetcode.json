@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T06:31:47.389Z",
+ "updated": "2027-01-01T15:05:58.816Z",
  "daily": {
   "date": "2027-01-01",
   "id": "278",
   "title": "First Bad Version",
   "slug": "first-bad-version",
   "difficulty": "Easy",
-  "acRate": 48.2,
+  "acRate": 48.5,
   "paid": false,
   "tags": [
    "Binary Search",
@@ -20,7 +20,7 @@
    "title": "First Bad Version",
    "slug": "first-bad-version",
    "difficulty": "Easy",
-   "acRate": 48.2,
+   "acRate": 48.5,
    "paid": false,
    "tags": [
     "Binary Search",
