@@ -1,18 +1,32 @@
 {
- "updated": "2026-12-31T14:41:52.800Z",
+ "updated": "2027-01-01T06:31:47.389Z",
  "daily": {
-  "date": "2026-12-31",
-  "id": "1791",
-  "title": "Find Center of Star Graph",
-  "slug": "find-center-of-star-graph",
+  "date": "2027-01-01",
+  "id": "278",
+  "title": "First Bad Version",
+  "slug": "first-bad-version",
   "difficulty": "Easy",
-  "acRate": 87.3,
+  "acRate": 48.2,
   "paid": false,
   "tags": [
-   "Graph Theory"
+   "Binary Search",
+   "Interactive"
   ]
  },
  "dailies": [
+  {
+   "date": "2027-01-01",
+   "id": "278",
+   "title": "First Bad Version",
+   "slug": "first-bad-version",
+   "difficulty": "Easy",
+   "acRate": 48.2,
+   "paid": false,
+   "tags": [
+    "Binary Search",
+    "Interactive"
+   ]
+  },
   {
    "date": "2026-12-31",
    "id": "1791",
@@ -422,24 +436,6 @@
     "Graph Theory",
     "Topological Sort",
     "Directed Acyclic Graph"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "id": "1202",
-   "title": "Smallest String With Swaps",
-   "slug": "smallest-string-with-swaps",
-   "difficulty": "Medium",
-   "acRate": 66.7,
-   "paid": false,
-   "tags": [
-    "Array",
-    "Hash Table",
-    "String",
-    "Depth-First Search",
-    "Breadth-First Search",
-    "Union-Find",
-    "Sorting"
    ]
   }
  ],
