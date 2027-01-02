@@ -1,19 +1,32 @@
 {
- "updated": "2027-01-01T15:05:58.816Z",
+ "updated": "2027-01-02T05:52:05.317Z",
  "daily": {
-  "date": "2027-01-01",
-  "id": "278",
-  "title": "First Bad Version",
-  "slug": "first-bad-version",
+  "date": "2027-01-02",
+  "id": "1796",
+  "title": "Second Largest Digit in a String",
+  "slug": "second-largest-digit-in-a-string",
   "difficulty": "Easy",
-  "acRate": 48.5,
+  "acRate": 58.4,
   "paid": false,
   "tags": [
-   "Binary Search",
-   "Interactive"
+   "Hash Table",
+   "String"
   ]
  },
  "dailies": [
+  {
+   "date": "2027-01-02",
+   "id": "1796",
+   "title": "Second Largest Digit in a String",
+   "slug": "second-largest-digit-in-a-string",
+   "difficulty": "Easy",
+   "acRate": 58.4,
+   "paid": false,
+   "tags": [
+    "Hash Table",
+    "String"
+   ]
+  },
   {
    "date": "2027-01-01",
    "id": "278",
@@ -420,22 +433,6 @@
    "tags": [
     "Two Pointers",
     "String"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "id": "1203",
-   "title": "Sort Items by Groups Respecting Dependencies",
-   "slug": "sort-items-by-groups-respecting-dependencies",
-   "difficulty": "Hard",
-   "acRate": 69.1,
-   "paid": false,
-   "tags": [
-    "Depth-First Search",
-    "Breadth-First Search",
-    "Graph Theory",
-    "Topological Sort",
-    "Directed Acyclic Graph"
    ]
   }
  ],
