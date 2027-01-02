@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T05:52:05.317Z",
+ "updated": "2027-01-02T13:52:21.169Z",
  "daily": {
   "date": "2027-01-02",
   "id": "1796",
   "title": "Second Largest Digit in a String",
   "slug": "second-largest-digit-in-a-string",
   "difficulty": "Easy",
-  "acRate": 58.4,
+  "acRate": 61.4,
   "paid": false,
   "tags": [
    "Hash Table",
@@ -20,7 +20,7 @@
    "title": "Second Largest Digit in a String",
    "slug": "second-largest-digit-in-a-string",
    "difficulty": "Easy",
-   "acRate": 58.4,
+   "acRate": 61.4,
    "paid": false,
    "tags": [
     "Hash Table",
